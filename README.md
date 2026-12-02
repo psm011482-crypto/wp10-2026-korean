@@ -2,6 +2,10 @@
 
 Windows Steam판 **Winning Post 10 2026 v1.0.4.0**용 비공식 한국어 패치입니다.
 
+## 최신 버전: 0.9.2
+
+**최신 버전은 [0.9.2](https://github.com/psm011482-crypto/wp10-2026-korean/releases/tag/v0.9.2)입니다.** Assets에서 `WP10_2026_Korean_0.9.2.zip`을 받고, 압축 안의 `읽어주세요_0.9.2.txt`를 따라 설치해 주세요. 이전 버전은 [배포 파일 목록](https://github.com/psm011482-crypto/wp10-2026-korean/releases)에 있습니다. 아래 v0.7.0-beta 안내는 예전 버전 기록입니다.
+
 ## v0.7.0-beta 안내
 
 **v0.7.0-beta 배포 파일을 공개했습니다.** [다운로드 페이지](https://github.com/psm011482-crypto/wp10-2026-korean/releases/tag/v0.7.0-beta)의 Assets에서 `WP10_2026_Korean_v0.7.0-beta_install-fix4.zip`을 받으세요. 함께 제공하는 `.zip.sha256` 파일로 무결성을 확인할 수 있습니다. GitHub의 Source code 파일은 설치용 패키지가 아닙니다.
