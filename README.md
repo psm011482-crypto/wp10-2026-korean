@@ -9,7 +9,7 @@ Windows Steam판 **Winning Post 10 2026 v1.0.4.0**용 비공식 한국어 패치
 함께 올린 `WP10_2026_Korean_0.9.3.1.zip.sha256.txt`로 내려받은 파일을 확인할 수 있습니다.
 
 ```text
-05248FE17ED933D8C9788331031AAFFF1C6ED5DB848933699C8210F0728FC244
+C5E0195F1F7AEC3458EB390BF6C1F354D45D92B6294DA4D75560D3EAFE700494
 ```
 
 문제가 있으면 「되돌리기.bat」으로 제거하거나 [0.9.3](https://github.com/psm011482-crypto/wp10-2026-korean/releases/tag/v0.9.3)으로 돌아갈 수 있습니다. 바뀐 점은 [0.9.3.1 릴리스](https://github.com/psm011482-crypto/wp10-2026-korean/releases/tag/v0.9.3.1) 본문에 있습니다.
